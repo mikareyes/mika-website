@@ -15,6 +15,11 @@ find, read, or cite the site. Format:
 
 ---
 
+## 2026-12-01 — Forbes coverage on venture capital
+- **What:** Added Jen Yip’s Forbes article to the Fun Features volume on `/press`, with a dedicated clipping page linked from the archive and included in the sitemap.
+- **Why:** Give readers and search engines a direct link to the Forbes article quoting Mika Reyes on first-time founders and venture capital.
+- **Check:** After deployment, confirm the clipping appears in the live sitemap and check its indexing status in Search Console after two weeks.
+
 ## 2026-11-25 — Exact-match answers for Search Console queries
 - **What:** Added question-shaped H2s and `faq:` items that use the exact wording of queries each page already ranks for (Search Console, last 3 months). Covers the Meta Muse, AI poster, Claude-watches-YouTube, Claude memory, Grok bot, Polsia, flights, trading, AEO, AI email, design partnership and wedding timeline pages, plus a text version of the Can You Hear Me Now? rules (previously image-only). `updated` bumped on every edited guide so IndexNow resubmits them.
 - **Why:** These pages get high impressions but low CTR (e.g. "can claude watch youtube videos" 1,413 impr / 2 clicks, "how to plan a wedding timeline" 9,394 impr / 0 clicks). Matching the query verbatim with an answer-first reply targets featured snippets, People Also Ask and AI answer citations.

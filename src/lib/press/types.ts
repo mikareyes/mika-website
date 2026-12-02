@@ -3,7 +3,7 @@ export type PressManifestEntry = {
   title: string;
   url: string | null;
   cover: string | null;
-  notionPageId: string;
+  notionPageId?: string;
   lastEdited: string;
 };
 
@@ -19,6 +19,6 @@ export type PressFrontmatter = {
   cover: string | null;
   /** Optional SEO meta description; falls back to a body excerpt. */
   description?: string;
-  notionPageId: string;
+  notionPageId?: string;
   lastEdited: string;
 };
