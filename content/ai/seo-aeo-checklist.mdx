@@ -1,0 +1,97 @@
+---
+title: "SEO and AEO Checklist: 10 Website Fixes for Google and AI"
+description: >-
+  An SEO and AEO checklist of 10 website fixes that help you rank on Google and
+  get cited by ChatGPT, from question headers and FAQs to robots.txt and Bing.
+tags:
+  - beginner
+published: "2026-12-10"
+updated: "2026-12-10"
+cta: Run the checklist
+faq:
+  - question: "Which fix should I do first if I only have ten minutes?"
+    answer: >-
+      Open your robots.txt and check that AI crawlers like GPTBot, OAI-SearchBot
+      and ClaudeBot are not blocked. If they are, ChatGPT and Claude cannot read
+      your site, so none of the other nine fixes can help you there.
+  - question: "Do I need a developer to work through this checklist?"
+    answer: >-
+      No. You can check every item yourself by looking at your live pages,
+      opening yoursite.com/robots.txt and running a page through Google's Rich
+      Results Test. You may want help for structured data and redirects, but
+      finding the problems takes no code.
+  - question: "What is the difference between SEO and AEO?"
+    answer: >-
+      SEO helps Google rank your page in its list of results. AEO, or answer
+      engine optimization, helps AI tools like ChatGPT quote your page inside
+      their answer. Most of this checklist helps with both at once.
+  - question: "How long does it take to see results after these fixes?"
+    answer: >-
+      Crawlers usually pick up changes within days to a few weeks once your
+      sitemap is submitted to Google Search Console, Bing Webmaster Tools and
+      Brave Search. Submitting is what shortens the wait.
+---
+
+To show up on Google and in ChatGPT, fix ten things on your website: short URLs, question-shaped headers, answer-first paragraphs, visible authors and dates, real alt text, internal links, FAQs, structured data, AI-crawler access, and search engine submissions. Each one takes minutes to check, and you don't need a developer to find what's broken.
+
+My personal website got 653,000 Google impressions in three months, and my startup saw search impressions jump over 1,000% in a week. These ten fixes are what I check on every site now. If you'd rather have an AI agent run them for you, I walk through that in [How to Audit Your Website SEO and AEO with AI](/ai/how-to-audit-website-seo-aeo-with-ai).
+
+> **Key insight:** If you only fix one thing tonight, open your robots.txt. If AI crawlers are blocked there, ChatGPT can't read the other nine.
+
+## What should you fix on your website to rank on Google and ChatGPT?
+
+Start with how each page reads, then make sure machines can find and understand it. Items 1 to 7 are about the page itself. Items 8 to 10 are the plumbing that lets search engines and AI tools reach it.
+
+### Make every page easy to quote
+
+**1. Keep your URLs short and descriptive**
+
+A good URL tells a person and a crawler what the page is about before they open it. If one has a date, an ID or "?p=" in it, rename it to a few plain words. Then set up a 301 redirect (a permanent forwarding rule) from the old URL so you keep the traffic it already earned.
+
+**2. Write your headers as the questions people actually ask AI**
+
+People type full questions into ChatGPT, so your headers should match them. To test one, paste it into ChatGPT as a prompt. If it reads like something a person would type, it works. If it reads like a slide title, rewrite it as a question.
+
+**3. Put a 1 to 2 sentence answer right under every header**
+
+AI tools lift the first sentences under a header as the answer. Read only the first two sentences under each of yours. If they don't answer the header on their own, rewrite them so the answer comes first and the explanation comes after.
+
+**4. Show the author and the last-updated date**
+
+Search engines and AI tools trust pages that show who wrote them and when they were last checked. Put a byline and an updated date on the page. Then put the same date in your structured data as dateModified, not only in the visible text, so machines can read it too.
+
+**5. Write real alt text for every image**
+
+Alt text is the short description attached to an image for screen readers and crawlers. Describe what's in the image like you're telling a friend on the phone. "IMG_4032" doesn't count, and neither does "screenshot."
+
+**6. Link each page to 2 to 3 related pages**
+
+Internal links show crawlers how your pages connect and which ones matter. Use anchor text that says where the link goes. "Click here" tells a crawler nothing, while "how to claim your business on ChatGPT" tells it exactly what's on the other side, like this link to my guide on [how to claim your business on ChatGPT](/ai/how-to-claim-your-business-on-chatgpt).
+
+**7. End every key page with an FAQ**
+
+An FAQ gives AI tools short, ready-made answers to quote. Pull the questions from your DMs and sales calls, in the exact words people used. Those are the same words they type into ChatGPT. For more ways to write for answer engines, see [10 Practical Ways to Start AEO](/ai/10-practical-ways-to-start-aeo).
+
+### Let machines find and read your site
+
+**8. Add structured data so machines know what the page is and who wrote it**
+
+Structured data, also called schema, is a hidden block of code that labels your page for machines: this is an article, this is the author, this is the FAQ. Run the page through Google's [Rich Results Test](https://search.google.com/test/rich-results) to see if it reads. If it finds nothing, ask whoever runs your site to add Article and FAQPage schema.
+
+**9. Publish an llms.txt and make sure robots.txt isn't blocking AI bots**
+
+robots.txt is the file that tells crawlers what they may read. Open yoursite.com/robots.txt and look for "Disallow" under GPTBot, OAI-SearchBot or ClaudeBot. If you see it, those AI tools can't read your site. Then add an llms.txt, a plain-text file that lists your most important pages for AI tools. The terms are all defined in my [AEO and SEO glossary](/ai/aeo-seo-glossary).
+
+**10. Submit to Google Search Console, Bing Webmaster Tools and Brave Search**
+
+Submitting your sitemap tells each search engine your pages exist instead of waiting for it to stumble onto them. Start with [Google Search Console](https://search.google.com/search-console). [Bing Webmaster Tools](https://www.bing.com/webmasters) can import your sites from Search Console in one click, and Bing matters for AI because ChatGPT search draws on it. Finish with [Brave Search](https://search.brave.com/submit-url), which some AI assistants use for web search.
+
+## How do you check all ten without doing it by hand?
+
+Let an AI agent run the checklist for you. My free, open-source [AEO and SEO skills pack](https://github.com/kingscrosslabs/aeo-seo-skills) includes a technical audit skill that checks these items and more on your live site, grades each one and hands you the fixes. The full walkthrough is in [How to Audit Your Website SEO and AEO with AI](/ai/how-to-audit-website-seo-aeo-with-ai).
+
+Here are some related guides to check out:
+1. [How to Audit Your Website SEO and AEO with AI](/ai/how-to-audit-website-seo-aeo-with-ai)
+2. [10 Practical Ways to Start AEO (So ChatGPT Cites You)](/ai/10-practical-ways-to-start-aeo)
+3. [AEO and SEO Glossary: 44 Search Terms for Beginners](/ai/aeo-seo-glossary)
+4. [How to Claim Your Business on ChatGPT](/ai/how-to-claim-your-business-on-chatgpt)
