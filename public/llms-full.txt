@@ -9,6 +9,7 @@ For the site overview and other sections, see [llms.txt](https://mikareyes.com/l
 ## All guides
 
 - [Which AI Startup Growth Channel Should You Start With?](https://mikareyes.com/ai/ai-startup-growth-channels): AI startup growth channels by stage, from founder-led outreach and Reddit to free templates and referrals. See what to test first and when to add a channel.
+- [How to Claim Your Business on ChatGPT](https://mikareyes.com/ai/how-to-claim-your-business-on-chatgpt): Claim your business on ChatGPT through Business Hub, verify your profile, and use discovery topics to see how people find your business in AI search.
 - [AI Tools for Business: 15 Picks by Job, With Prices](https://mikareyes.com/ai/ai-tools-for-business): The best AI tools for business, by job, with what each costs: assistant, agent, meetings, docs, email, forms, SEO, and social. Plus what I tried and dropped.
 - [AI Marketing Tools for Startups: Picks by Job, With Prices](https://mikareyes.com/ai/ai-marketing-tools): AI marketing tools for startups and founders, by job: content, design, video, SEO, social, DMs, paid ads, email, and listening, with what each costs.
 - [Free AI Tools That Are Actually Free ($0 Founder Stack)](https://mikareyes.com/ai/free-ai-tools): Free AI tools that stay free, not trials: ChatGPT, Claude, Fathom, Tally, NotebookLM, and more, with the real limits and catches, plus a $0 stack by job.

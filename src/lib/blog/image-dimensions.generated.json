@@ -47,6 +47,14 @@
     "width": 6000,
     "height": 4000
   },
+  "/about-assets/hero-illustration.webp": {
+    "width": 1536,
+    "height": 1024
+  },
+  "/about-assets/hero-photo-aligned.jpg": {
+    "width": 3000,
+    "height": 2000
+  },
   "/ai-guides/3-ai-travel-features-ask-maps-button.png": {
     "width": 281,
     "height": 536
@@ -835,6 +843,26 @@
     "width": 1024,
     "height": 596
   },
+  "/ai-guides/how-to-claim-your-business-on-chatgpt-agent-builder.png": {
+    "width": 281,
+    "height": 159
+  },
+  "/ai-guides/how-to-claim-your-business-on-chatgpt-business-details.png": {
+    "width": 633,
+    "height": 448
+  },
+  "/ai-guides/how-to-claim-your-business-on-chatgpt-insights.png": {
+    "width": 1600,
+    "height": 900
+  },
+  "/ai-guides/how-to-claim-your-business-on-chatgpt-profile.png": {
+    "width": 1600,
+    "height": 900
+  },
+  "/ai-guides/how-to-claim-your-business-on-chatgpt-website.png": {
+    "width": 591,
+    "height": 263
+  },
   "/ai-guides/how-to-create-bulk-ad-voiceovers-claude-fish-audio-api-keys.png": {
     "width": 911,
     "height": 424
@@ -854,6 +882,18 @@
   "/ai-guides/how-to-create-bulk-ad-voiceovers-claude-fish-audio-storyteller-voice.png": {
     "width": 696,
     "height": 602
+  },
+  "/ai-guides/how-to-create-interactive-3d-website-with-ai-mobile.png": {
+    "width": 780,
+    "height": 1560
+  },
+  "/ai-guides/how-to-create-interactive-3d-website-with-ai-open-book.png": {
+    "width": 1600,
+    "height": 920
+  },
+  "/ai-guides/how-to-create-interactive-3d-website-with-ai-shelf.png": {
+    "width": 1600,
+    "height": 920
   },
   "/ai-guides/how-to-get-started-with-grok-bot-in-1-day-agent-computer-chrome.png": {
     "width": 1431,
@@ -898,6 +938,26 @@
   "/ai-guides/how-to-make-ai-emails-sound-human-human-review-batch.png": {
     "width": 1444,
     "height": 828
+  },
+  "/ai-guides/how-to-make-ai-website-not-look-ai-generated-ai-slop-tells.png": {
+    "width": 634,
+    "height": 406
+  },
+  "/ai-guides/how-to-make-ai-website-not-look-ai-generated-impeccable.png": {
+    "width": 1489,
+    "height": 1025
+  },
+  "/ai-guides/how-to-make-ai-website-not-look-ai-generated-refero-styles.png": {
+    "width": 1968,
+    "height": 1002
+  },
+  "/ai-guides/how-to-make-ai-website-not-look-ai-generated-taste-skill.png": {
+    "width": 1042,
+    "height": 883
+  },
+  "/ai-guides/how-to-make-ai-website-not-look-ai-generated-threeui.png": {
+    "width": 599,
+    "height": 593
   },
   "/ai-guides/how-to-set-up-grok-bot-with-7-ideas-debbie-chief-of-staff.png": {
     "width": 1600,
@@ -1267,6 +1327,10 @@
     "width": 1024,
     "height": 744
   },
+  "/ai-guides/seo-aeo-audit-prompt.png": {
+    "width": 1506,
+    "height": 800
+  },
   "/ai-guides/seo-aeo-audit-website-updates.png": {
     "width": 636,
     "height": 1024
@@ -1274,6 +1338,26 @@
   "/ai-guides/seo-aeo-audit-what-improved.png": {
     "width": 933,
     "height": 1024
+  },
+  "/ai-guides/seo-aeo-tryadeli-ai-search.png": {
+    "width": 2000,
+    "height": 848
+  },
+  "/ai-guides/seo-aeo-tryadeli-google-search.png": {
+    "width": 2000,
+    "height": 804
+  },
+  "/ai-guides/seo-aeo-tryadeli-link-preview.png": {
+    "width": 1044,
+    "height": 830
+  },
+  "/ai-guides/seo-aeo-tryadeli-llms-txt.png": {
+    "width": 2000,
+    "height": 1005
+  },
+  "/ai-guides/seo-aeo-tryadeli-sitemap-success.png": {
+    "width": 1314,
+    "height": 490
   },
   "/ai-guides/social-media-skills-pack-cover.png": {
     "width": 795,
@@ -2446,6 +2530,710 @@
   "/decks/_library/Screenshot 2026-09-26 at 4.48.39 PM.png": {
     "width": 2656,
     "height": 1476
+  },
+  "/decks/_library/Screenshot 2026-09-27 at 3.32.46 PM.png": {
+    "width": 1828,
+    "height": 1088
+  },
+  "/decks/_library/Screenshot 2026-09-28 at 5.32.46 PM.png": {
+    "width": 1015,
+    "height": 699
+  },
+  "/decks/_library/Screenshot 2026-09-28 at 5.33.01 PM.png": {
+    "width": 1046,
+    "height": 757
+  },
+  "/decks/_library/Screenshot 2026-09-30 at 10.40.39 AM.png": {
+    "width": 696,
+    "height": 832
+  },
+  "/decks/_library/Screenshot 2026-09-30 at 2.23.29 PM.png": {
+    "width": 829,
+    "height": 950
+  },
+  "/decks/_library/Screenshot 2026-10-01 at 1.16.16 PM.png": {
+    "width": 773,
+    "height": 886
+  },
+  "/decks/_library/Screenshot 2026-10-02 at 6.24.27 PM.png": {
+    "width": 690,
+    "height": 148
+  },
+  "/decks/_library/Screenshot 2026-10-02 at 6.24.50 PM.png": {
+    "width": 687,
+    "height": 172
+  },
+  "/decks/_library/Screenshot 2026-10-02 at 6.24.59 PM.png": {
+    "width": 654,
+    "height": 124
+  },
+  "/decks/_library/Screenshot 2026-10-02 at 6.25.08 PM.png": {
+    "width": 685,
+    "height": 82
+  },
+  "/decks/_library/Screenshot 2026-10-02 at 9.03.05 PM.png": {
+    "width": 1844,
+    "height": 1828
+  },
+  "/decks/_library/Screenshot 2026-10-02 at 9.03.48 PM.png": {
+    "width": 702,
+    "height": 692
+  },
+  "/decks/_library/Screenshot 2026-10-07 at 8.58.48 AM.png": {
+    "width": 1390,
+    "height": 888
+  },
+  "/decks/_library/Screenshot 2026-10-08 at 1.18.25 PM.png": {
+    "width": 734,
+    "height": 629
+  },
+  "/decks/_library/Screenshot 2026-10-08 at 2.54.10 PM.png": {
+    "width": 1427,
+    "height": 985
+  },
+  "/decks/_library/Screenshot 2026-10-08 at 2.54.25 PM.png": {
+    "width": 1439,
+    "height": 1002
+  },
+  "/decks/_library/Screenshot 2026-10-08 at 5.30.14 PM.png": {
+    "width": 1068,
+    "height": 445
+  },
+  "/decks/_library/Screenshot 2026-10-09 at 1.17.32 PM.png": {
+    "width": 1796,
+    "height": 1009
+  },
+  "/decks/_library/Screenshot 2026-10-09 at 1.19.30 PM.png": {
+    "width": 1884,
+    "height": 1027
+  },
+  "/decks/_library/Screenshot 2026-10-09 at 12.16.46 PM.png": {
+    "width": 1595,
+    "height": 891
+  },
+  "/decks/_library/Screenshot 2026-10-09 at 12.19.06 PM.png": {
+    "width": 1570,
+    "height": 752
+  },
+  "/decks/_library/Screenshot 2026-10-11 at 8.42.58 PM.png": {
+    "width": 1594,
+    "height": 1600
+  },
+  "/decks/_library/Screenshot 2026-10-12 at 11.42.44 AM.png": {
+    "width": 1841,
+    "height": 866
+  },
+  "/decks/_library/Screenshot 2026-10-12 at 11.43.36 AM.png": {
+    "width": 1331,
+    "height": 664
+  },
+  "/decks/_library/Screenshot 2026-10-12 at 3.24.14 PM.png": {
+    "width": 1432,
+    "height": 913
+  },
+  "/decks/_library/Screenshot 2026-10-12 at 9.17.49 AM.png": {
+    "width": 481,
+    "height": 268
+  },
+  "/decks/_library/Screenshot 2026-10-14 at 1.01.15 PM.png": {
+    "width": 641,
+    "height": 283
+  },
+  "/decks/_library/Screenshot 2026-10-14 at 12.08.44 PM.png": {
+    "width": 2005,
+    "height": 1059
+  },
+  "/decks/_library/Screenshot 2026-10-14 at 12.10.36 PM.png": {
+    "width": 1981,
+    "height": 1072
+  },
+  "/decks/_library/Screenshot 2026-10-18 at 9.22.08 AM.png": {
+    "width": 2128,
+    "height": 1532
+  },
+  "/decks/_library/Screenshot 2026-10-18 at 9.22.22 AM.png": {
+    "width": 622,
+    "height": 312
+  },
+  "/decks/_library/Screenshot 2026-10-18 at 9.22.46 AM.png": {
+    "width": 1570,
+    "height": 1918
+  },
+  "/decks/_library/Screenshot 2026-10-18 at 9.23.35 AM.png": {
+    "width": 1520,
+    "height": 502
+  },
+  "/decks/_library/Screenshot 2026-10-18 at 9.26.51 AM.png": {
+    "width": 2096,
+    "height": 1132
+  },
+  "/decks/_library/Screenshot 2026-10-18 at 9.27.50 AM.png": {
+    "width": 3432,
+    "height": 1652
+  },
+  "/decks/_library/Screenshot 2026-10-19 at 1.13.04 PM.png": {
+    "width": 2,
+    "height": 2
+  },
+  "/decks/_library/Screenshot 2026-10-19 at 1.13.14 PM.png": {
+    "width": 930,
+    "height": 1034
+  },
+  "/decks/_library/Screenshot 2026-10-19 at 9.46.29 AM.png": {
+    "width": 1551,
+    "height": 983
+  },
+  "/decks/_library/Screenshot 2026-10-19 at 9.46.36 AM.png": {
+    "width": 1546,
+    "height": 1047
+  },
+  "/decks/_library/Screenshot 2026-10-19 at 9.46.48 AM.png": {
+    "width": 1369,
+    "height": 1093
+  },
+  "/decks/_library/Screenshot 2026-10-20 at 9.08.48 AM.png": {
+    "width": 611,
+    "height": 383
+  },
+  "/decks/_library/Screenshot 2026-10-21 at 5.58.05 PM.png": {
+    "width": 453,
+    "height": 408
+  },
+  "/decks/_library/Screenshot 2026-10-21 at 5.58.18 PM.png": {
+    "width": 454,
+    "height": 327
+  },
+  "/decks/_library/Screenshot 2026-10-21 at 5.58.21 PM.png": {
+    "width": 548,
+    "height": 410
+  },
+  "/decks/_library/Screenshot 2026-10-21 at 6.17.04 PM.png": {
+    "width": 469,
+    "height": 273
+  },
+  "/decks/_library/Screenshot 2026-10-21 at 6.17.06 PM.png": {
+    "width": 428,
+    "height": 222
+  },
+  "/decks/_library/Screenshot 2026-10-21 at 6.17.15 PM.png": {
+    "width": 460,
+    "height": 404
+  },
+  "/decks/_library/Screenshot 2026-10-22 at 8.59.11 AM.png": {
+    "width": 744,
+    "height": 939
+  },
+  "/decks/_library/Screenshot 2026-10-23 at 7.18.34 AM.png": {
+    "width": 1143,
+    "height": 415
+  },
+  "/decks/_library/Screenshot 2026-10-23 at 7.19.38 AM.png": {
+    "width": 1321,
+    "height": 691
+  },
+  "/decks/_library/Screenshot 2026-10-24 at 2.39.51 PM.png": {
+    "width": 1492,
+    "height": 932
+  },
+  "/decks/_library/Screenshot 2026-10-24 at 3.41.14 PM.png": {
+    "width": 1008,
+    "height": 240
+  },
+  "/decks/_library/Screenshot 2026-10-24 at 3.41.19 PM.png": {
+    "width": 268,
+    "height": 278
+  },
+  "/decks/_library/Screenshot 2026-10-24 at 3.41.41 PM.png": {
+    "width": 650,
+    "height": 126
+  },
+  "/decks/_library/Screenshot 2026-10-24 at 3.44.16 PM.png": {
+    "width": 2198,
+    "height": 208
+  },
+  "/decks/_library/Screenshot 2026-10-26 at 1.08.44 PM.png": {
+    "width": 1065,
+    "height": 464
+  },
+  "/decks/_library/Screenshot 2026-10-26 at 11.52.15 AM.png": {
+    "width": 447,
+    "height": 422
+  },
+  "/decks/_library/Screenshot 2026-10-26 at 9.42.26 AM.png": {
+    "width": 681,
+    "height": 457
+  },
+  "/decks/_library/Screenshot 2026-10-26 at 9.42.29 AM.png": {
+    "width": 647,
+    "height": 486
+  },
+  "/decks/_library/Screenshot 2026-10-26 at 9.55.01 AM.png": {
+    "width": 637,
+    "height": 301
+  },
+  "/decks/_library/Screenshot 2026-10-26 at 9.59.39 AM.png": {
+    "width": 705,
+    "height": 286
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 12.17.11 PM.png": {
+    "width": 660,
+    "height": 578
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 12.18.12 PM.png": {
+    "width": 607,
+    "height": 787
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 12.19.59 PM.png": {
+    "width": 1659,
+    "height": 920
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 12.20.47 PM.png": {
+    "width": 1627,
+    "height": 909
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 3.04.55 PM.png": {
+    "width": 1198,
+    "height": 820
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 3.05.04 PM.png": {
+    "width": 1144,
+    "height": 917
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 3.05.08 PM.png": {
+    "width": 1146,
+    "height": 680
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 5.19.08 PM.png": {
+    "width": 1031,
+    "height": 448
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 5.57.16 PM.png": {
+    "width": 814,
+    "height": 1038
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 5.57.20 PM.png": {
+    "width": 1608,
+    "height": 1225
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 6.20.04 PM.png": {
+    "width": 364,
+    "height": 202
+  },
+  "/decks/_library/Screenshot 2026-10-28 at 8.10.25 AM.png": {
+    "width": 992,
+    "height": 1200
+  },
+  "/decks/_library/Screenshot 2026-10-29 at 12.39.22 PM.png": {
+    "width": 549,
+    "height": 388
+  },
+  "/decks/_library/Screenshot 2026-10-29 at 8.18.14 PM.png": {
+    "width": 1167,
+    "height": 1012
+  },
+  "/decks/_library/Screenshot 2026-10-29 at 8.18.56 PM.png": {
+    "width": 1124,
+    "height": 851
+  },
+  "/decks/_library/Screenshot 2026-10-29 at 8.20.03 PM.png": {
+    "width": 416,
+    "height": 725
+  },
+  "/decks/_library/Screenshot 2026-10-30 at 2.57.12 PM.png": {
+    "width": 1051,
+    "height": 559
+  },
+  "/decks/_library/Screenshot 2026-10-30 at 6.00.20 PM.png": {
+    "width": 1672,
+    "height": 1319
+  },
+  "/decks/_library/Screenshot 2026-10-30 at 6.00.29 PM.png": {
+    "width": 1684,
+    "height": 1318
+  },
+  "/decks/_library/Screenshot 2026-10-30 at 6.00.54 PM.png": {
+    "width": 1678,
+    "height": 1314
+  },
+  "/decks/_library/Screenshot 2026-10-30 at 6.01.17 PM.png": {
+    "width": 1636,
+    "height": 1312
+  },
+  "/decks/_library/Screenshot 2026-11-01 at 8.46.39 AM.png": {
+    "width": 1992,
+    "height": 718
+  },
+  "/decks/_library/Screenshot 2026-11-01 at 8.55.14 AM.png": {
+    "width": 2000,
+    "height": 804
+  },
+  "/decks/_library/Screenshot 2026-11-01 at 8.59.35 AM.png": {
+    "width": 2038,
+    "height": 864
+  },
+  "/decks/_library/Screenshot 2026-11-01 at 9.20.37 AM.png": {
+    "width": 864,
+    "height": 338
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 1.36.00 PM.png": {
+    "width": 654,
+    "height": 829
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 10.00.44 AM.png": {
+    "width": 1706,
+    "height": 1090
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 10.00.55 AM.png": {
+    "width": 1760,
+    "height": 1200
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 10.11.39 AM.png": {
+    "width": 2011,
+    "height": 1150
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 10.19.42 AM.png": {
+    "width": 286,
+    "height": 159
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 10.22.35 AM.png": {
+    "width": 1,
+    "height": 3
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 11.39.46 AM.png": {
+    "width": 1462,
+    "height": 651
+  },
+  "/decks/_library/Screenshot 2026-11-02 at 6.28.00 PM.png": {
+    "width": 883,
+    "height": 489
+  },
+  "/decks/_library/Screenshot 2026-11-03 at 2.45.53 PM.png": {
+    "width": 219,
+    "height": 158
+  },
+  "/decks/_library/Screenshot 2026-11-03 at 7.04.44 PM.png": {
+    "width": 630,
+    "height": 531
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 1.22.45 PM.png": {
+    "width": 602,
+    "height": 503
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 12.49.36 PM.png": {
+    "width": 613,
+    "height": 678
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.13.36 PM.png": {
+    "width": 145,
+    "height": 121
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.25.19 PM.png": {
+    "width": 373,
+    "height": 411
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.25.26 PM.png": {
+    "width": 379,
+    "height": 399
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.25.36 PM.png": {
+    "width": 389,
+    "height": 391
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.31.01 PM.png": {
+    "width": 651,
+    "height": 363
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.31.08 PM.png": {
+    "width": 637,
+    "height": 748
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.31.19 PM.png": {
+    "width": 636,
+    "height": 658
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.31.32 PM.png": {
+    "width": 636,
+    "height": 865
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.31.36 PM.png": {
+    "width": 624,
+    "height": 644
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.31.49 PM.png": {
+    "width": 626,
+    "height": 517
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.31.51 PM.png": {
+    "width": 614,
+    "height": 433
+  },
+  "/decks/_library/Screenshot 2026-11-04 at 2.32.01 PM.png": {
+    "width": 624,
+    "height": 461
+  },
+  "/decks/_library/Screenshot 2026-11-06 at 3.36.38 PM.png": {
+    "width": 784,
+    "height": 985
+  },
+  "/decks/_library/Screenshot 2026-11-06 at 4.16.02 PM.png": {
+    "width": 694,
+    "height": 359
+  },
+  "/decks/_library/Screenshot 2026-11-06 at 4.16.24 PM.png": {
+    "width": 692,
+    "height": 327
+  },
+  "/decks/_library/Screenshot 2026-11-06 at 4.16.32 PM.png": {
+    "width": 727,
+    "height": 351
+  },
+  "/decks/_library/Screenshot 2026-11-06 at 9.55.27 AM.png": {
+    "width": 591,
+    "height": 96
+  },
+  "/decks/_library/Screenshot 2026-11-08 at 12.49.18 PM.png": {
+    "width": 2046,
+    "height": 1148
+  },
+  "/decks/_library/Screenshot 2026-11-08 at 12.49.34 PM.png": {
+    "width": 2038,
+    "height": 1146
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 2.36.40 PM.png": {
+    "width": 1140,
+    "height": 1203
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 4.41.38 PM.png": {
+    "width": 1288,
+    "height": 1256
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 4.41.47 PM.png": {
+    "width": 1406,
+    "height": 1197
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.04 PM.png": {
+    "width": 818,
+    "height": 1246
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.16 PM.png": {
+    "width": 833,
+    "height": 1172
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.20 PM.png": {
+    "width": 804,
+    "height": 1161
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.25 PM.png": {
+    "width": 851,
+    "height": 1224
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.29 PM.png": {
+    "width": 820,
+    "height": 1130
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.33 PM.png": {
+    "width": 819,
+    "height": 1202
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.38 PM.png": {
+    "width": 786,
+    "height": 1189
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 7.45.49 PM.png": {
+    "width": 765,
+    "height": 1220
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 8.41.50 AM.png": {
+    "width": 1071,
+    "height": 615
+  },
+  "/decks/_library/Screenshot 2026-11-09 at 8.42.08 PM.png": {
+    "width": 1,
+    "height": 2
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 1.19.11 PM.png": {
+    "width": 1007,
+    "height": 1016
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 1.20.37 PM.png": {
+    "width": 882,
+    "height": 1169
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 1.53.13 PM.png": {
+    "width": 544,
+    "height": 548
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 11.50.22 AM.png": {
+    "width": 1508,
+    "height": 694
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 11.57.01 AM.png": {
+    "width": 1012,
+    "height": 499
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 12.17.18 PM.png": {
+    "width": 698,
+    "height": 505
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 12.25.57 PM.png": {
+    "width": 720,
+    "height": 413
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 12.28.12 PM (2).png": {
+    "width": 2560,
+    "height": 1440
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 12.28.12 PM.png": {
+    "width": 3456,
+    "height": 2234
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 12.46.30 PM.png": {
+    "width": 1873,
+    "height": 930
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 2.02.22 PM.png": {
+    "width": 547,
+    "height": 179
+  },
+  "/decks/_library/Screenshot 2026-11-10 at 8.54.36 AM.png": {
+    "width": 1189,
+    "height": 1103
+  },
+  "/decks/_library/Screenshot 2026-11-11 at 11.09.28 AM.png": {
+    "width": 353,
+    "height": 138
+  },
+  "/decks/_library/Screenshot 2026-11-11 at 4.45.56 PM.png": {
+    "width": 1012,
+    "height": 671
+  },
+  "/decks/_library/Screenshot 2026-11-12 at 12.47.03 PM.png": {
+    "width": 1232,
+    "height": 1308
+  },
+  "/decks/_library/Screenshot 2026-11-12 at 4.08.49 PM.png": {
+    "width": 1150,
+    "height": 926
+  },
+  "/decks/_library/Screenshot 2026-11-13 at 2.04.52 PM.png": {
+    "width": 226,
+    "height": 82
+  },
+  "/decks/_library/Screenshot 2026-11-13 at 2.06.06 PM.png": {
+    "width": 220,
+    "height": 72
+  },
+  "/decks/_library/Screenshot 2026-11-13 at 2.18.11 PM.png": {
+    "width": 396,
+    "height": 248
+  },
+  "/decks/_library/Screenshot 2026-11-13 at 2.37.18 PM.png": {
+    "width": 350,
+    "height": 114
+  },
+  "/decks/_library/Screenshot 2026-11-13 at 5.01.59 PM.png": {
+    "width": 1131,
+    "height": 1283
+  },
+  "/decks/_library/Screenshot 2026-11-17 at 12.11.04 PM.png": {
+    "width": 810,
+    "height": 723
+  },
+  "/decks/_library/Screenshot 2026-11-17 at 12.43.31 PM.png": {
+    "width": 1046,
+    "height": 301
+  },
+  "/decks/_library/Screenshot 2026-11-17 at 12.46.35 PM.png": {
+    "width": 280,
+    "height": 105
+  },
+  "/decks/_library/Screenshot 2026-11-19 at 12.25.44 PM.png": {
+    "width": 697,
+    "height": 169
+  },
+  "/decks/_library/Screenshot 2026-11-19 at 12.31.17 PM.png": {
+    "width": 1310,
+    "height": 1082
+  },
+  "/decks/_library/Screenshot 2026-11-19 at 3.03.35 PM.png": {
+    "width": 321,
+    "height": 55
+  },
+  "/decks/_library/Screenshot 2026-11-24 at 2.44.15 PM.png": {
+    "width": 584,
+    "height": 568
+  },
+  "/decks/_library/Screenshot 2026-11-24 at 2.45.26 PM.png": {
+    "width": 293,
+    "height": 186
+  },
+  "/decks/_library/Screenshot 2026-11-25 at 1.33.57 PM.png": {
+    "width": 1576,
+    "height": 98
+  },
+  "/decks/_library/Screenshot 2026-11-25 at 3.20.10 PM.png": {
+    "width": 3296,
+    "height": 1852
+  },
+  "/decks/_library/Screenshot 2026-11-30 at 11.29.06 AM.png": {
+    "width": 446,
+    "height": 476
+  },
+  "/decks/_library/Screenshot 2026-11-30 at 11.29.24 AM.png": {
+    "width": 1287,
+    "height": 371
+  },
+  "/decks/_library/Screenshot 2026-11-30 at 2.33.26 PM.png": {
+    "width": 1600,
+    "height": 803
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 3.52.40 PM.png": {
+    "width": 724,
+    "height": 430
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.00.09 PM.png": {
+    "width": 756,
+    "height": 146
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.01.10 PM.png": {
+    "width": 746,
+    "height": 160
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.05.28 PM.png": {
+    "width": 1128,
+    "height": 1542
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.40.55 PM.png": {
+    "width": 841,
+    "height": 465
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.41.19 PM.png": {
+    "width": 842,
+    "height": 492
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.41.43 PM.png": {
+    "width": 865,
+    "height": 439
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.41.56 PM.png": {
+    "width": 826,
+    "height": 434
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.42.10 PM.png": {
+    "width": 1188,
+    "height": 478
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.42.37 PM.png": {
+    "width": 835,
+    "height": 597
+  },
+  "/decks/_library/Screenshot 2026-12-01 at 8.46.01 PM.png": {
+    "width": 700,
+    "height": 741
+  },
+  "/decks/_library/Screenshot 2026-12-03 at 10.23.25 AM.png": {
+    "width": 533,
+    "height": 915
   },
   "/decks/_library/academic.gif": {
     "width": 245,

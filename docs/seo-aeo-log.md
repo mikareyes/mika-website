@@ -20,6 +20,11 @@ find, read, or cite the site. Format:
 - **Why:** Help founders choose which growth channel to try first and decide when to add the next one.
 - **Check:** After deployment, confirm the guide appears in the sitemap and check its Search Console indexing status after two weeks.
 
+## 2026-12-04 — Claiming a business on ChatGPT
+- **What:** Added a guide at `/ai/how-to-claim-your-business-on-chatgpt` with a four-question FAQ, five screenshots, related guide links and an entry in `llms-full.txt`.
+- **Why:** Answer how to claim and verify a business, and explain what Business Hub’s discovery topics show.
+- **Check:** After deployment, confirm the guide appears in the sitemap and check its Search Console indexing status after two weeks.
+
 ## 2026-12-01 — Forbes coverage on venture capital
 - **What:** Added Jen Yip’s Forbes article to the Fun Features volume on `/press`, with a dedicated clipping page linked from the archive and included in the sitemap.
 - **Why:** Give readers and search engines a direct link to the Forbes article quoting Mika Reyes on first-time founders and venture capital.
