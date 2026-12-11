@@ -15,6 +15,11 @@ find, read, or cite the site. Format:
 
 ---
 
+## 2026-12-11 — Server-side request log for AI guides
+- **What:** Added `src/proxy.ts`, which sends one `guide_request` PostHog event for each full request to `/ai/<slug>` and `/ai/<slug>.md`. The event carries the raw user agent, slug, format, referrer and `Accept` header. It sends no IP and creates no person profile. Next.js in-site navigation and prefetches are skipped.
+- **Why:** AI assistants that fetch a guide on a user's behalf (`Claude-User`, `ChatGPT-User`, `Perplexity-User`) and AI crawlers (`ClaudeBot`, `GPTBot`) don't run JavaScript, so posthog-js never saw them. We want to know how often people hand a guide to an AI, compared with how often people read it directly.
+- **Check:** In PostHog (mikareyes.com project), break `guide_request` down by `$virt_traffic_category`: `ai_assistant` = fetched on someone's behalf, `ai_crawler` = crawlers, `regular` = humans who arrived from outside the site. Confirm events arrive within a day of deployment, then compare per guide after two weeks on the "AI guides: bots, agents & copy-for-AI" dashboard.
+
 ## 2026-12-10 — SEO and AEO checklist guide
 - **What:** Added `/ai/seo-aeo-checklist`, a 10-item website checklist with question-shaped H2s, a four-question FAQ, internal links to related AEO guides and an entry in `llms-full.txt`. The URL was already 404ing in production.
 - **Why:** Give the Instagram/TikTok "Top 10 things to rank on AEO and SEO" video a guide to link to, and answer checklist-style queries about ranking in Google and ChatGPT.
