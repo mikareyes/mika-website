@@ -8,6 +8,7 @@ For the site overview and other sections, see [llms.txt](https://mikareyes.com/l
 
 ## All guides
 
+- [SEO and AEO Checklist: 10 Website Fixes for Google and AI](https://mikareyes.com/ai/seo-aeo-checklist): An SEO and AEO checklist of 10 website fixes that help you rank on Google and get cited by ChatGPT, from question headers and FAQs to robots.txt and Bing.
 - [Which AI Startup Growth Channel Should You Start With?](https://mikareyes.com/ai/ai-startup-growth-channels): AI startup growth channels by stage, from founder-led outreach and Reddit to free templates and referrals. See what to test first and when to add a channel.
 - [How to Claim Your Business on ChatGPT](https://mikareyes.com/ai/how-to-claim-your-business-on-chatgpt): Claim your business on ChatGPT through Business Hub, verify your profile, and use discovery topics to see how people find your business in AI search.
 - [AI Tools for Business: 15 Picks by Job, With Prices](https://mikareyes.com/ai/ai-tools-for-business): The best AI tools for business, by job, with what each costs: assistant, agent, meetings, docs, email, forms, SEO, and social. Plus what I tried and dropped.

@@ -15,6 +15,11 @@ find, read, or cite the site. Format:
 
 ---
 
+## 2026-12-10 — SEO and AEO checklist guide
+- **What:** Added `/ai/seo-aeo-checklist`, a 10-item website checklist with question-shaped H2s, a four-question FAQ, internal links to related AEO guides and an entry in `llms-full.txt`. The URL was already 404ing in production.
+- **Why:** Give the Instagram/TikTok "Top 10 things to rank on AEO and SEO" video a guide to link to, and answer checklist-style queries about ranking in Google and ChatGPT.
+- **Check:** After deployment, confirm the guide returns 200 and appears in the sitemap, then check its Search Console indexing status after two weeks.
+
 ## 2026-12-04 — Choosing an AI startup growth channel
 - **What:** Added `/ai/ai-startup-growth-channels` with a three-question FAQ, a growth playbook infographic, related guide links and an entry in `llms-full.txt`.
 - **Why:** Help founders choose which growth channel to try first and decide when to add the next one.
